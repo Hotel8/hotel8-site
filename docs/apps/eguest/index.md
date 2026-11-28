@@ -1,7 +1,11 @@
 ---
-sidebar_position: 5
+sidebar_position: 1
+title: "eGuest - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-eguest/edit/main/PRODUCT.md
 ---
-
 # eGuest - guest app
 
 The in-stay guest companion: digital check-in, folio view, upsell
@@ -21,9 +25,4 @@ into the hotel8 services.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/eguest/) - the maintainer's README in the consolidated reference section.
 

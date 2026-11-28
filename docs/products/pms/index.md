@@ -1,7 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
+title: "Hotel8:PMS - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-pms/edit/main/PRODUCT.md
 ---
-
 # Hotel8:PMS - Property Management System
 
 The property-management core of the vertical: it owns properties,
@@ -45,13 +49,4 @@ composes against PMS; none shadow-writes it.
 | Folios | charges, payments, settlement | `hotel8:pms:folios:write` |
 | Housekeeping | room status, assignments | `hotel8:pms:housekeeping:write` |
 | Group blocks | blocks, allocations, releases | `hotel8:pms:blocks:write` |
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/pms/) - the maintainer's README in the consolidated reference section.
 

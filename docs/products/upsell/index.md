@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Hotel8:Upsell - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-upsell/edit/main/PRODUCT.md
 ---
-
 # Hotel8:Upsell - Offer Engine
 
 The offer-generation and guest-upsell engine: it reacts to PMS
@@ -32,13 +36,4 @@ Sentin8:Func.
 | Offers | generate, list, accept, decline | `hotel8:upsell:offers:write` |
 | Templates | offer templates, rules | `hotel8:upsell:templates:write` |
 | Guest context | eligibility queries | `hotel8:upsell:guest:read` |
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/upsell/) - the maintainer's README in the consolidated reference section.
 

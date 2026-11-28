@@ -1,7 +1,11 @@
 ---
-sidebar_position: 6
+sidebar_position: 1
+title: "Hotel8:Meta - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-meta/edit/main/PRODUCT.md
 ---
-
 # Hotel8:Meta - Metasearch Integration
 
 The metasearch integration service (Google Hotel Ads, Trivago, Kayak,
@@ -29,13 +33,4 @@ distribution story.
 | Bids | strategies, sync | `hotel8:meta:bids:read` |
 | Prices | rate pushes | `hotel8:meta:prices:write` |
 | Signals | impressions, clicks, bookings | `hotel8:meta:signals:read` |
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/meta/) - the maintainer's README in the consolidated reference section.
 

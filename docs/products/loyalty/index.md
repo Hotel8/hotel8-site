@@ -1,7 +1,11 @@
 ---
-sidebar_position: 7
+sidebar_position: 1
+title: "Hotel8:Loyalty - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-loyalty/edit/main/PRODUCT.md
 ---
-
 # Hotel8:Loyalty - Guest Loyalty Program
 
 The guest-loyalty engine: it defines reward programs and tiers,
@@ -30,13 +34,4 @@ deterministic, event-sourced, auditable.
 | Points | award, adjust, balance | `hotel8:loyalty:points:read` |
 | Tiers | progress, benefits | `hotel8:loyalty:tiers:read` |
 | Redemptions | certificates, folio discounts | `hotel8:loyalty:redemptions:write` |
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/loyalty/) - the maintainer's README in the consolidated reference section.
 

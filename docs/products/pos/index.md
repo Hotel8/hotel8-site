@@ -1,7 +1,11 @@
 ---
-sidebar_position: 3
+sidebar_position: 1
+title: "Hotel8:POS - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-pos/edit/main/PRODUCT.md
 ---
-
 # Hotel8:POS - Point of Sale
 
 The food-and-beverage point-of-sale service: outlets, service areas,
@@ -32,13 +36,4 @@ delegated payment path.
 | Tables | status, sections | `hotel8:pos:tables:read` |
 | Kitchen | routing, station queues | `hotel8:pos:kitchen:write` |
 | Payments | capture, post-to-room | `hotel8:pos:payments:write` |
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/pos/) - the maintainer's README in the consolidated reference section.
 

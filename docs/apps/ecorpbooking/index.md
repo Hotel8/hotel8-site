@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "eCorpBooking - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-ecorpbooking/edit/main/PRODUCT.md
 ---
-
 # eCorpBooking - corporate booking app
 
 The corporate traveler's booking surface: negotiated rates,
@@ -20,9 +24,4 @@ of the company.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/ecorpbooking/) - the maintainer's README in the consolidated reference section.
 

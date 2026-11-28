@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "ePMS - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-epms/edit/main/PRODUCT.md
 ---
-
 # ePMS - property staff app
 
 The property management station for hotel staff: front-desk
@@ -23,9 +27,4 @@ member's live role set.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/epms/) - the maintainer's README in the consolidated reference section.
 

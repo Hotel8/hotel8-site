@@ -1,7 +1,11 @@
 ---
-sidebar_position: 6
+sidebar_position: 1
+title: "eKiosk - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Hotel8/hotel8-ekiosk/edit/main/PRODUCT.md
 ---
-
 # eKiosk - lobby kiosk
 
 The lobby self-service kiosk: check-in and check-out, room-key
@@ -21,9 +25,4 @@ pickup, and upsell surfacing - the unattended guest touchpoint.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/ekiosk/) - the maintainer's README in the consolidated reference section.
 
