@@ -13,7 +13,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-meta/edit/main/DESIGN.md
 (`meta.channels`, `channel_configs`, `channel_secrets`, `rate_ads`, `clicks`,
 `sync_log` + `meta.channel_type` enum + `meta.outbox` /
 `meta.audit_journal`); event family `meta`; the ARI-republish direct
-consumer; RFW admin pages.
+consumer; SDUI admin pages.
 
 **NOT owned:** rate/inventory truth (hotel8:pms), distribution mechanics
 (hotel8:distrib), auth decisions (Sentin8:Auth + Shield), payment capture.
@@ -127,7 +127,7 @@ erDiagram
   (`reservation:write`).
 - Click/attribution listing; sync-log browsing.
 
-**Admin/RFU**: RFW pages + shared policy admin trio.
+**Admin/RFU**: SDUI pages + shared policy admin trio.
 
 ### Cross-service data access - decision order (membus → bus → owner API)
 

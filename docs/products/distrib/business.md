@@ -29,7 +29,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-distrib/edit/main/BUSINESS.md
 | Content push | Channel content publication |
 | Booking intake | Channel reservations with status pushback |
 | Sync ledger | Per-update delivery tracking with retries and replay |
-| Admin console | RFW pages incl. shared policy admin |
+| Admin console | SDUI pages incl. shared policy admin |
 
 **What the service does NOT own (business boundary)**
 

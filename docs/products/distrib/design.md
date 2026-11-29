@@ -14,7 +14,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-distrib/edit/main/DESIGN.md
 `rate_plan_mappings`, `rate_updates`, `inventory_updates`, `bookings`,
 `sync_log`, + `distrib.channel_type` / `distrib.sync_status` enums +
 `distrib.outbox` / `distrib.audit_journal`); event family `distrib`; the
-ARI-republication direct consumer; RFW admin pages.
+ARI-republication direct consumer; SDUI admin pages.
 
 **NOT owned:** room inventory/rates truth (hotel8:pms), actual reservation
 state in-house (hotel8:pms holds it via received bookings), identity (Auth),
@@ -147,7 +147,7 @@ stateDiagram-v2
 - Reservation intake + status pushing (`reservation:received/updated/
   status_pushed`); sync replay (`sync:retried`).
 
-**Admin/RFU**: RFW pages + shared policy admin (per-channel ARI edit
+**Admin/RFU**: SDUI pages + shared policy admin (per-channel ARI edit
 windows as ABAC; channel-partner edges as ReBAC).
 
 ### Cross-service data access - decision order (membus → bus → owner API)

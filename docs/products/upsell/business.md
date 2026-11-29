@@ -30,7 +30,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-upsell/edit/main/BUSINESS.md
 | Offer presentation | Guest-app offer listing + accept/decline |
 | Settlement | Accepted paid offers settle through payments; transaction records reflect results |
 | Frequency governance | Decline memory + frequency caps per stay |
-| Admin console | RFW pages incl. shared Shield policy admin |
+| Admin console | SDUI pages incl. shared Shield policy admin |
 
 **What the service does NOT own (business boundary)**
 

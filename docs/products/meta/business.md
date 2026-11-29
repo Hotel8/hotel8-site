@@ -30,7 +30,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-meta/edit/main/BUSINESS.md
 | Rate verification | Ad-vs-inventory verification gate |
 | Sync operations | Full and partial (ARI) syncs with a ledger |
 | Click attribution | Click telemetry tied to booking references |
-| Admin console | RFW pages incl. shared Shield policy admin |
+| Admin console | SDUI pages incl. shared Shield policy admin |
 
 **What the service does NOT own (business boundary)**
 

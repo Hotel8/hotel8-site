@@ -32,7 +32,7 @@ custom_edit_url: https://github.com/Hotel8/hotel8-pos/edit/main/BUSINESS.md
 | Reporting & EOD | Outlet-level reports, end-of-day report generation and export |
 | Offline mode | Terminal-disconnected operation with reconciliation on sync |
 | Loyalty coupling | Redemption of loyalty rewards at the table |
-| Admin console | RFW pages incl. shared Shield policy admin |
+| Admin console | SDUI pages incl. shared Shield policy admin |
 
 **What the service does NOT own (business boundary)**
 
