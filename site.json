@@ -191,5 +191,13 @@
       "label": "POS and Upsell payments ride Bank8:Payments",
       "url": "https://bank8.dev/docs/products/payments/"
     }
-  ]
+  ],
+  "ogCard": {
+    "motif": "keycard",
+    "descriptor": [
+      "The whole property in one system: PMS,",
+      "distribution, loyalty and upsell."
+    ],
+    "footer": "PMS  ·  Distribution  ·  Loyalty"
+  }
 }
